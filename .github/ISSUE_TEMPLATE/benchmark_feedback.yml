@@ -1,0 +1,25 @@
+name: Benchmark or Reproducibility Report
+description: Report an issue reproducing an experiment or suggest a new scaffolder/metric.
+title: "[Benchmark]: "
+labels: ["triage"]
+body:
+  - type: dropdown
+    id: experiment
+    attributes:
+      label: Related Component
+      options:
+        - core-framework
+        - exp-01-reference-count
+        - exp-02-phylogenetic-distance
+        - exp-03-tool-parameters
+        - exp-04-mag-bgc-recovery
+        - Website / Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Environment & Details
+      description: Describe your OS, Conda/Docker setup, and expected vs. observed behavior.
+    validations:
+      required: true
